@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment (do not commit)
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+
+# Audio files (keep datasets out of git)
+*.wav
